@@ -104,3 +104,13 @@
 .transition-heading h2{margin:0;font-size:clamp(48px,7.5vw,104px);line-height:.98;letter-spacing:-.075em;font-weight:500}
 .transition-heading h2 em{font-family:var(--serif);font-weight:500;letter-spacing:-.06em;color:var(--orange)}
 @media(max-width:650px){.build-showcase.transition-section{min-height:300px;padding:96px 6vw}.transition-heading h2{font-size:clamp(39px,10vw,57px);line-height:1.04}}
+/* Editorial three-step delivery approach */
+.build-showcase.transition-section{min-height:0;display:block;padding:clamp(120px,15vw,210px) 8vw clamp(105px,12vw,160px)}
+.transition-heading{margin-bottom:clamp(66px,8vw,112px)}
+.delivery-columns{width:min(100%,1240px);margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,62px)}
+.delivery-step{padding:21px 0 0;border-top:1px solid #d8d5d0}
+.delivery-number{display:block;margin-bottom:38px;color:#d71920;font:10px var(--mono);letter-spacing:.055em}
+.delivery-step h3{margin:0 0 16px;color:#171716;font-size:clamp(22px,2.25vw,31px);line-height:1.08;letter-spacing:-.055em;font-weight:500}
+.delivery-step p{max-width:340px;margin:0;color:#686762;font-size:14px;line-height:1.75}
+@media(max-width:800px){.build-showcase.transition-section{padding:100px 7vw 105px}.transition-heading{margin-bottom:64px}.delivery-columns{grid-template-columns:1fr;gap:30px}.delivery-step{padding-top:16px}.delivery-number{margin-bottom:17px}.delivery-step h3{font-size:25px}.delivery-step p{max-width:580px}}
+@media(max-width:650px){.build-showcase.transition-section{padding:86px 6vw 88px}.transition-heading{margin-bottom:48px}.delivery-columns{gap:25px}}
