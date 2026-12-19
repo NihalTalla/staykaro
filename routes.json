@@ -1,0 +1,261 @@
+[
+  {
+    "path": "/services/",
+    "title": "Services",
+    "description": "AI automation, software engineering, product design and engineering support from Agentrix.",
+    "eyebrow": "SERVICES",
+    "heading": "Build what your business needs next.",
+    "body": "Agentrix brings product thinking and engineering together across three focused service areas.",
+    "sections": [
+      [
+        "AI & Intelligent Automation",
+        "Custom AI agents, AI voice calling, business process and workflow automation, and AI integrations.",
+        "/services/ai-automation/"
+      ],
+      [
+        "Software & Product Engineering",
+        "Web and mobile applications, SaaS, enterprise software, APIs and backend systems.",
+        "/services/software-engineering/"
+      ],
+      [
+        "Product Design & Engineering Support",
+        "UI/UX design, prototypes, software maintenance, performance optimization and technical support.",
+        "/services/product-design/"
+      ]
+    ]
+  },
+  {
+    "path": "/services/ai-automation/",
+    "title": "AI & Intelligent Automation",
+    "description": "Custom AI agents, voice calling, workflow automation and integrations built around business needs.",
+    "eyebrow": "SERVICE / 01",
+    "heading": "Make useful work flow.",
+    "body": "We help businesses apply AI and automation to practical workflows. Work starts by understanding the process, constraints and desired outcome.",
+    "sections": [
+      [
+        "Capabilities",
+        "Custom AI agents · AI voice calling · Business process automation · Workflow automation · AI integrations",
+        "/contact/"
+      ],
+      [
+        "Who it’s for",
+        "Teams looking to reduce repetitive work, connect systems or explore a focused AI use case.",
+        "/contact/"
+      ],
+      [
+        "What we deliver",
+        "Scoping, solution design, implementation, integration and ongoing support.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/services/software-engineering/",
+    "title": "Software & Product Engineering",
+    "description": "Web, mobile, SaaS and enterprise software engineering from Agentrix.",
+    "eyebrow": "SERVICE / 02",
+    "heading": "Software built around the way you work.",
+    "body": "From a new digital product to an internal business system, we design and engineer software around clear user and operational needs.",
+    "sections": [
+      [
+        "Capabilities",
+        "Web applications · Mobile apps · SaaS · Enterprise software · API and backend engineering",
+        "/contact/"
+      ],
+      [
+        "Who it’s for",
+        "Startups shaping a product, and established teams modernizing or extending software.",
+        "/contact/"
+      ],
+      [
+        "What we deliver",
+        "Product discovery, architecture, design, development, deployment and support.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/services/product-design/",
+    "title": "Product Design & Engineering Support",
+    "description": "Product design, prototyping, maintenance, performance optimization and technical support.",
+    "eyebrow": "SERVICE / 03",
+    "heading": "Make products clearer. Keep them moving.",
+    "body": "We help teams shape usable product experiences and look after the systems that power them.",
+    "sections": [
+      [
+        "Capabilities",
+        "UI/UX design · Product prototyping · Software maintenance · Performance optimization · Technical support",
+        "/contact/"
+      ],
+      [
+        "Who it’s for",
+        "Teams validating a product direction or improving an existing digital experience.",
+        "/contact/"
+      ],
+      [
+        "What we deliver",
+        "Product flows, prototypes, implementation guidance, technical reviews and ongoing improvements.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/products/",
+    "title": "Products",
+    "description": "Explore Agentrix proprietary products, including AI Caller, currently in private beta.",
+    "eyebrow": "PRODUCTS",
+    "heading": "Products built from real needs.",
+    "body": "Our product portfolio is growing. AI Caller is currently in private beta. Additional product information will be shared when its approved name and details are ready.",
+    "sections": [
+      [
+        "AI Caller · Private beta",
+        "An Agentrix product in private beta. Product capabilities, integrations and use cases are being verified.",
+        "/products/voice/"
+      ],
+      [
+        "More to come",
+        "A second product is under review. Its name, verified features and availability are pending approval.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/products/voice/",
+    "title": "AI Caller · Private beta",
+    "description": "Learn about AI Caller, an Agentrix product in private beta.",
+    "eyebrow": "AGENTRIX PRODUCT / PRIVATE BETA",
+    "heading": "A new way to think about voice workflows.",
+    "body": "AI Caller is an Agentrix product in private beta. Product capabilities, integrations and use cases are being verified; contact Agentrix to express interest. No feature or performance claims are made here.",
+    "sections": [
+      [
+        "Availability",
+        "Private beta · Registration and product details are being coordinated directly.",
+        "/contact/"
+      ],
+      [
+        "Interested in the beta?",
+        "Send a project enquiry and mention AI Caller private beta.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/about/",
+    "title": "About Agentrix",
+    "description": "Agentrix is an AI-first technology company and enterprise software engineering partner.",
+    "eyebrow": "ABOUT AGENTRIX",
+    "heading": "Engineering with intent.",
+    "body": "Agentrix works with startups, small and medium-sized businesses, and enterprises in India and international markets. We design, build, integrate, deploy and support business software and intelligent automation.",
+    "sections": [
+      [
+        "Our approach",
+        "Understand the problem. Plan the work. Design and build with care. Deploy and support.",
+        "/services/"
+      ],
+      [
+        "Our focus",
+        "Practical AI, dependable software engineering, and considered product design.",
+        "/services/"
+      ]
+    ]
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact Agentrix",
+    "description": "Start a business project enquiry with Agentrix.",
+    "eyebrow": "START A CONVERSATION",
+    "heading": "Tell us what you’re working on.",
+    "body": "Share the challenge, idea or product you want to move forward. This frontend demo validates locally but does not send or store your details.",
+    "sections": [
+      [
+        "Prefer to explore first?",
+        "Review our three services or see what we can share about AI Caller private beta.",
+        "/services/"
+      ]
+    ],
+    "kind": "contact"
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "description": "Privacy information for the Agentrix website.",
+    "eyebrow": "LEGAL",
+    "heading": "Privacy policy.",
+    "body": "This development website does not currently submit or store form data. Before launch, Agentrix must publish a reviewed privacy notice describing the approved data controller, contact channel, purposes, retention periods, processors and applicable rights.",
+    "sections": [
+      [
+        "Contact",
+        "Privacy questions can be directed to the company through its approved contact channel.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/terms/",
+    "title": "Terms",
+    "description": "Terms of use for the Agentrix website.",
+    "eyebrow": "LEGAL",
+    "heading": "Website terms.",
+    "body": "These draft terms are not legal advice or approved launch terms. The company should provide reviewed terms covering website use, intellectual property, liability, governing law and contact details before publication.",
+    "sections": [
+      [
+        "Contact",
+        "For enquiries about the website or services, use the approved company contact channel.",
+        "/contact/"
+      ]
+    ]
+  },
+  {
+    "path": "/login/",
+    "kind": "login",
+    "title": "Client Preview Login",
+    "description": "Open the Agentrix presentation dashboard demo without using real credentials.",
+    "eyebrow": "CLIENT AREA / DEMO",
+    "heading": "A preview of what’s inside.",
+    "body": "This is a presentation-only login screen. Authentication is not connected. Use the button to open the static dashboard preview; do not enter or share a real password.",
+    "sections": [
+      [
+        "Dashboard preview",
+        "View a sample client workspace with clearly marked placeholder content.",
+        "/dashboard-preview/"
+      ],
+      [
+        "Forgot password?",
+        "Password recovery is not connected in this frontend demo.",
+        "/forgot-password/"
+      ]
+    ]
+  },
+  {
+    "path": "/forgot-password/",
+    "kind": "forgot",
+    "title": "Forgot Password Demo",
+    "description": "Password recovery screen preview. No reset email is sent in this frontend demo.",
+    "eyebrow": "CLIENT AREA / DEMO",
+    "heading": "Password help preview.",
+    "body": "This screen demonstrates password recovery only. It does not send email, change account access, or store the address you enter.",
+    "sections": [
+      [
+        "Back to demo login",
+        "Return to the presentation-only client login screen.",
+        "/login/"
+      ]
+    ]
+  },
+  {
+    "path": "/dashboard-preview/",
+    "kind": "dashboard",
+    "title": "Dashboard Preview",
+    "description": "A static presentation preview of a possible Agentrix client dashboard.",
+    "eyebrow": "CLIENT AREA / STATIC PREVIEW",
+    "heading": "A clearer view of the work.",
+    "body": "Illustrative dashboard layout for presentation. All figures, activity, and records are placeholders; no client account or live data is connected.",
+    "sections": [
+      [
+        "Back to demo login",
+        "This preview is public and does not require authentication.",
+        "/login/"
+      ]
+    ]
+  }
+]

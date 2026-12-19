@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Keep search discovery separate from model-training access.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /

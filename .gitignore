@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+debug.log
+.DS_Store
+Agentrix_Website_Redesign_Handoff.docx
+noveldigital.pro_ (1).png
