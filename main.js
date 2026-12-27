@@ -37,7 +37,17 @@ if ('IntersectionObserver' in window) {
 }
 syncBackgroundVideo();
 
-document.querySelectorAll('[data-demo-form]').forEach(form => {
+const partnerLogos = document.querySelector('.partner-logos');
+if (partnerLogos && 'IntersectionObserver' in window && !reducedMotion.matches) {
+  const partnerObserver = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    partnerLogos.classList.add('partner-logos-visible');
+    partnerObserver.disconnect();
+  }, { threshold: 0.15 });
+  partnerObserver.observe(partnerLogos);
+}
+
+document.querySelectorAll('[data-enquiry-email]').forEach(form => {
   const slider = form.querySelector('[data-scope-slider]');
   const scopeNames = ['Focused sprint', 'Product build', 'Connected systems', 'Ongoing engineering'];
   const scopeImages = ['/assets/scope-focused.svg', '/assets/scope-product.svg', '/assets/scope-connected.svg', '/assets/scope-ongoing.svg'];
@@ -57,9 +67,25 @@ document.querySelectorAll('[data-demo-form]').forEach(form => {
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
-    const status = form.querySelector('[data-form-status]');
-    status.textContent = 'Validation complete. This frontend demo did not send or save your details.';
-    form.reset();
+    const enquiry = new FormData(form);
+    const budget = enquiry.get('budget');
+    const timeline = enquiry.get('timeline');
+    const subject = 'Agentrix project enquiry';
+    const body = [
+      `Name: ${enquiry.get('name')}`,
+      `Email: ${enquiry.get('email')}`,
+      `Company: ${enquiry.get('company')}`,
+      `Country: ${enquiry.get('country')}`,
+      `Service: ${enquiry.get('service')}`,
+      `Engagement: ${enquiry.get('engagementLabel')}`,
+      ...(budget ? [`Estimated budget: ${enquiry.get('currency')} ${budget}`] : []),
+      ...(timeline ? [`Timeline: ${timeline}`] : []),
+      '',
+      String(enquiry.get('description')).trim()
+    ].join('\r\n');
+    form.querySelector('[data-form-status]').textContent =
+      `If the draft does not open, send your enquiry to ${form.dataset.enquiryEmail}.`;
+    window.location.href = `mailto:${form.dataset.enquiryEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 });
 

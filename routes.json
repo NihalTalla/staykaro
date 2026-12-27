@@ -3,9 +3,9 @@
     "path": "/services/",
     "title": "Services",
     "description": "AI automation, software engineering, product design and engineering support from Agentrix.",
-    "eyebrow": "SERVICES",
+    "kind": "services",
     "heading": "Build what your business needs next.",
-    "body": "Agentrix brings product thinking and engineering together across three focused service areas.",
+    "body": "We help businesses automate operations, develop intelligent AI solutions and build custom software that solves real-world challenges. From the first idea to deployment, we turn your requirements into reliable technology.",
     "sections": [
       [
         "AI & Intelligent Automation",
@@ -165,7 +165,7 @@
     "description": "Start a business project enquiry with Agentrix.",
     "eyebrow": "START A CONVERSATION",
     "heading": "Tell us what you’re working on.",
-    "body": "Share the challenge, idea or product you want to move forward. This frontend demo validates locally but does not send or store your details.",
+    "body": "Tell us about your project. The enquiry form prepares an email draft you can review and send.",
     "sections": [
       [
         "Prefer to explore first?",
@@ -178,32 +178,468 @@
   {
     "path": "/privacy-policy/",
     "title": "Privacy Policy",
-    "description": "Privacy information for the Agentrix website.",
-    "eyebrow": "LEGAL",
-    "heading": "Privacy policy.",
-    "body": "This development website does not currently submit or store form data. Before launch, Agentrix must publish a reviewed privacy notice describing the approved data controller, contact channel, purposes, retention periods, processors and applicable rights.",
-    "sections": [
-      [
-        "Contact",
-        "Privacy questions can be directed to the company through its approved contact channel.",
-        "/contact/"
+    "heading": "Privacy Policy",
+    "description": "How Agentrix collects, uses, stores and protects personal and business information.",
+    "body": "",
+    "policy": {
+      "dates": [
+        "Effective Date: 24 December 2026",
+        "Last Updated: 27 December 2026"
+      ],
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "blocks": [
+            "Welcome to Agentrix. We respect your privacy and are committed to protecting the personal and business information you share with us.",
+            "Agentrix is a business brand operated by StayKaro Private Limited, a company incorporated in India. This Privacy Policy explains how we collect, use, store, process and protect information when you visit our website, contact us, purchase our services or use our products and solutions.",
+            "By accessing our website or using our services, you acknowledge that you have read this Privacy Policy."
+          ]
+        },
+        {
+          "heading": "2. Information We Collect",
+          "blocks": [
+            "We may collect the following categories of information:",
+            "A. Personal Information",
+            [
+              "Full name",
+              "Business email address",
+              "Phone number",
+              "Company name",
+              "Job title and designation",
+              "Business address",
+              "Information submitted through contact forms"
+            ],
+            "B. Business and Project Information",
+            [
+              "Project requirements and specifications",
+              "Business documents and files shared with us",
+              "Technical requirements",
+              "Communication records",
+              "Feedback and project-related information"
+            ],
+            "C. Technical Information",
+            [
+              "IP address",
+              "Browser type and version",
+              "Device information",
+              "Operating system",
+              "Website usage data",
+              "Cookies and analytics information"
+            ],
+            "D. Payment Information",
+            "Payments are processed through authorized third-party payment service providers. We may receive transaction references, payment status, billing details and payment confirmation information.",
+            "We do not intentionally collect or store complete payment card numbers or CVV details on our own servers."
+          ]
+        },
+        {
+          "heading": "3. How We Use Your Information",
+          "blocks": [
+            "We may use collected information to:",
+            [
+              "Respond to enquiries and business requests.",
+              "Provide AI, automation and software development services.",
+              "Prepare proposals, quotations and agreements.",
+              "Process payments and issue invoices.",
+              "Manage client relationships and projects.",
+              "Provide customer support and technical assistance.",
+              "Improve our website, products and services.",
+              "Send relevant business communications.",
+              "Maintain security and prevent fraudulent activities.",
+              "Comply with applicable legal and regulatory requirements."
+            ],
+            "We will not use personal information for unrelated purposes without an appropriate lawful basis."
+          ]
+        },
+        {
+          "heading": "4. AI and Automated Technologies",
+          "blocks": [
+            "Agentrix develops and provides AI-powered solutions, including AI agents, conversational systems, voice automation and workflow automation.",
+            "Depending on the services you use, information may be processed by AI models, cloud infrastructure providers and third-party technology platforms to deliver the requested functionality.",
+            "Where AI-powered voice or conversational services involve recording or processing conversations, appropriate disclosures and permissions should be provided by the relevant service operator.",
+            "We do not intend to use confidential client information to train publicly available AI models without the necessary authorization."
+          ]
+        },
+        {
+          "heading": "5. Sharing of Information",
+          "blocks": [
+            "We do not sell personal information to third parties.",
+            "We may share information with trusted service providers when necessary to operate our business, including:",
+            [
+              "Cloud hosting providers.",
+              "Payment gateway providers.",
+              "Email and communication platforms.",
+              "CRM and project management platforms.",
+              "AI model and API providers.",
+              "Analytics and website infrastructure providers.",
+              "Professional advisers, auditors and legal authorities where required."
+            ],
+            "Such providers may process information only as necessary for their services and subject to appropriate contractual and security arrangements."
+          ]
+        },
+        {
+          "heading": "6. International Data Transfers",
+          "blocks": [
+            "Agentrix may work with clients and technology providers located in different countries.",
+            "Information may therefore be processed or transferred across international borders where necessary to deliver services, subject to applicable data protection laws and relevant contractual safeguards."
+          ]
+        },
+        {
+          "heading": "7. Data Security",
+          "blocks": [
+            "We implement reasonable technical and organizational safeguards designed to protect information against unauthorized access, disclosure, alteration, loss and misuse.",
+            "These measures may include:",
+            [
+              "Access controls and authentication.",
+              "Secure communication protocols.",
+              "Encryption where appropriate.",
+              "System monitoring.",
+              "Backup procedures.",
+              "Restricted employee access."
+            ],
+            "However, no internet-based system can guarantee absolute security."
+          ]
+        },
+        {
+          "heading": "8. Data Retention",
+          "blocks": [
+            "We retain information only for as long as reasonably necessary to fulfil the purposes described in this policy, complete contractual obligations, provide support, resolve disputes and meet applicable legal requirements.",
+            "When information is no longer required, we take reasonable steps to delete or securely dispose of it, subject to applicable retention obligations."
+          ]
+        },
+        {
+          "heading": "9. Cookies and Tracking Technologies",
+          "blocks": [
+            "Our website may use cookies and similar technologies to:",
+            [
+              "Maintain website functionality.",
+              "Understand website traffic.",
+              "Improve user experience.",
+              "Analyze visitor behaviour.",
+              "Support website performance and security."
+            ],
+            "You may control cookies through your browser settings. Where required, we will seek consent before using non-essential cookies."
+          ]
+        },
+        {
+          "heading": "10. Your Privacy Rights",
+          "blocks": [
+            "Depending on applicable laws and your location, you may have rights to:",
+            [
+              "Request access to your personal information.",
+              "Request correction of inaccurate information.",
+              "Request deletion of eligible information.",
+              "Withdraw consent where processing relies on consent.",
+              "Object to certain processing activities.",
+              "Request information about how your data is processed.",
+              "Submit privacy-related complaints."
+            ],
+            "Requests can be submitted using the contact details provided below. We may need to verify your identity before responding."
+          ]
+        },
+        {
+          "heading": "11. Third-Party Websites and Services",
+          "blocks": [
+            "Our website may contain links to external websites, platforms and services.",
+            "We are not responsible for the privacy practices, content or security of third-party websites. We encourage visitors to review their respective privacy policies."
+          ]
+        },
+        {
+          "heading": "12. Children's Privacy",
+          "blocks": [
+            "Our services are primarily intended for businesses and individuals aged 18 or above.",
+            "We do not knowingly collect personal information from children through our business website without appropriate authorization where required by law."
+          ]
+        },
+        {
+          "heading": "13. Changes to This Privacy Policy",
+          "blocks": [
+            "We may update this Privacy Policy periodically to reflect changes in our services, technology, business practices or applicable laws.",
+            "The revised policy will be published on this page with an updated effective date."
+          ]
+        },
+        {
+          "heading": "14. Contact Information",
+          "blocks": [
+            "For privacy-related enquiries, requests or complaints, please contact:",
+            "AGENTRIX – AI & Technology Solutions",
+            "Operated by StayKaro Private Limited",
+            "Email: {email}",
+            "Registered Office: D-55/b, Station Road Colony, Bellampalli, Mancherial, Telangana 504251",
+            "Country: India",
+            "Governing Framework: This Privacy Policy is intended to operate subject to applicable data protection and privacy laws, including applicable Indian data protection legislation and relevant international privacy requirements where applicable."
+          ]
+        }
       ]
-    ]
+    }
   },
   {
     "path": "/terms/",
     "title": "Terms",
-    "description": "Terms of use for the Agentrix website.",
-    "eyebrow": "LEGAL",
-    "heading": "Website terms.",
-    "body": "These draft terms are not legal advice or approved launch terms. The company should provide reviewed terms covering website use, intellectual property, liability, governing law and contact details before publication.",
-    "sections": [
-      [
-        "Contact",
-        "For enquiries about the website or services, use the approved company contact channel.",
-        "/contact/"
+    "heading": "Terms and Conditions",
+    "description": "Terms and conditions for the Agentrix website, products and services.",
+    "body": "",
+    "policy": {
+      "dates": [
+        "Effective Date: 24 December 2026",
+        "Last Updated: 27 December 2026"
+      ],
+      "sections": [
+        {
+          "heading": "1. Introduction",
+          "blocks": [
+            "Welcome to Agentrix.",
+            "These Terms and Conditions govern your access to and use of the Agentrix website, products, services and related business offerings.",
+            "Agentrix is a business brand operated by StayKaro Private Limited, an Indian private limited company.",
+            "By accessing our website, submitting an enquiry, purchasing our services or using our solutions, you agree to these Terms and Conditions.",
+            "If you do not agree with these terms, please discontinue using our website and services."
+          ]
+        },
+        {
+          "heading": "2. Our Services",
+          "blocks": [
+            "Agentrix provides technology and software-related services, which may include:",
+            [
+              "Artificial Intelligence and Agentic AI development.",
+              "AI-powered business automation.",
+              "AI voice and conversational solutions.",
+              "Custom software development.",
+              "Enterprise Resource Planning (ERP) systems.",
+              "Customer Relationship Management (CRM) solutions.",
+              "Web and application development.",
+              "SaaS product development.",
+              "API and third-party system integrations.",
+              "Cloud infrastructure and DevOps services.",
+              "IT consulting and technology solutions."
+            ],
+            "The exact scope of each engagement will be defined in the relevant proposal, quotation, Statement of Work (SOW) or service agreement."
+          ]
+        },
+        {
+          "heading": "3. Eligibility and User Responsibilities",
+          "blocks": [
+            "By using our services, you confirm that:",
+            [
+              "You are legally capable of entering into a binding agreement.",
+              "You provide accurate and complete information.",
+              "You have the authority to represent your organization, where applicable.",
+              "You will use our website and services for lawful purposes.",
+              "You will not misuse, disrupt or attempt unauthorized access to our systems."
+            ]
+          ]
+        },
+        {
+          "heading": "4. Enquiries, Proposals and Orders",
+          "blocks": [
+            "Submitting an enquiry through our website does not automatically establish a contractual relationship.",
+            "Project proposals and quotations may specify:",
+            [
+              "Project scope.",
+              "Deliverables.",
+              "Development milestones.",
+              "Estimated timelines.",
+              "Pricing and payment terms.",
+              "Client responsibilities.",
+              "Support and maintenance conditions."
+            ],
+            "A project will generally commence after the relevant agreement or SOW has been accepted and the required advance payment has been received."
+          ]
+        },
+        {
+          "heading": "5. Pricing and Payments",
+          "blocks": [
+            "All service prices will be communicated through our website, quotations or individual project proposals.",
+            "Depending on the engagement, prices may be quoted in INR, USD, GBP, EUR or another mutually agreed currency.",
+            "Payments may be processed through authorized payment gateways or approved bank transfer methods.",
+            "Unless otherwise agreed in writing:",
+            [
+              "Payments must be made according to the agreed invoice and milestone schedule.",
+              "Applicable taxes, bank charges and currency conversion charges will be handled according to the agreed commercial terms and applicable law.",
+              "Additional work outside the approved project scope may incur additional charges.",
+              "Delayed payments may affect project timelines and service availability."
+            ]
+          ]
+        },
+        {
+          "heading": "6. Project Scope and Change Requests",
+          "blocks": [
+            "We aim to deliver projects according to the agreed requirements and specifications.",
+            "Any significant change to the approved scope, features, integrations or deliverables may require:",
+            [
+              "A revised quotation.",
+              "Additional development time.",
+              "A revised project schedule.",
+              "Written approval from both parties."
+            ],
+            "Agentrix is not obligated to undertake additional work until the relevant change request is approved."
+          ]
+        },
+        {
+          "heading": "7. Client Responsibilities",
+          "blocks": [
+            "Clients are responsible for:",
+            [
+              "Providing accurate project requirements.",
+              "Supplying necessary information and materials.",
+              "Providing timely approvals and feedback.",
+              "Obtaining rights and permissions for materials they provide.",
+              "Providing access to required third-party systems.",
+              "Maintaining appropriate backups of their own data.",
+              "Complying with applicable laws when using our solutions."
+            ],
+            "Delays caused by incomplete information, delayed approvals or unavailable third-party services may affect delivery schedules."
+          ]
+        },
+        {
+          "heading": "8. Intellectual Property Rights",
+          "blocks": [
+            "Unless otherwise agreed in a signed contract or SOW:",
+            [
+              "Agentrix retains ownership of its pre-existing tools, frameworks, libraries, reusable components, development methodologies and proprietary technology.",
+              "Client-specific deliverables and ownership rights will be governed by the relevant project agreement.",
+              "Third-party software, APIs, open-source libraries and AI models remain subject to their respective licence terms.",
+              "Clients must not reproduce, redistribute or commercially exploit Agentrix proprietary materials without written permission."
+            ],
+            "Where ownership of custom-developed software is intended to transfer to a client, the applicable transfer conditions must be expressly documented in the project agreement and any agreed payments must be completed."
+          ]
+        },
+        {
+          "heading": "9. Confidentiality",
+          "blocks": [
+            "Both parties agree to take reasonable measures to protect confidential business, technical, financial and operational information exchanged during an engagement.",
+            "Confidential information must not be disclosed to unauthorized parties except where required by law or permitted under an applicable agreement.",
+            "A separate Non-Disclosure Agreement (NDA) may be executed where necessary."
+          ]
+        },
+        {
+          "heading": "10. AI and Third-Party Technologies",
+          "blocks": [
+            "Our solutions may integrate third-party AI models, cloud platforms, APIs, software tools and infrastructure providers.",
+            "We do not guarantee that third-party services will operate continuously or without errors, interruptions or changes.",
+            "AI-generated outputs may contain inaccuracies, incomplete information or unexpected results. Clients are responsible for reviewing and validating outputs before relying on them for important business decisions.",
+            "Clients must ensure their use of AI solutions complies with applicable laws, privacy obligations and relevant third-party platform policies."
+          ]
+        },
+        {
+          "heading": "11. Delivery and Support",
+          "blocks": [
+            "Project timelines, acceptance criteria, warranties, maintenance and technical support will be specified in the applicable agreement or SOW.",
+            "Unless expressly agreed otherwise, ongoing maintenance, hosting, third-party subscriptions and additional feature development are not included in one-time development charges."
+          ]
+        },
+        {
+          "heading": "12. Limitation of Liability",
+          "blocks": [
+            "To the maximum extent permitted by applicable law, Agentrix and StayKaro Private Limited shall not be responsible for indirect, incidental, special or consequential losses arising from the use of the website or services.",
+            "Nothing in these Terms excludes liability that cannot legally be excluded.",
+            "Any additional limitation of liability, including financial caps, must be agreed in the applicable client contract."
+          ]
+        },
+        {
+          "heading": "13. Suspension and Termination",
+          "blocks": [
+            "We may suspend or discontinue access to services where reasonably necessary due to:",
+            [
+              "Non-payment.",
+              "Breach of contractual obligations.",
+              "Fraudulent or unlawful activities.",
+              "Security threats.",
+              "Misuse of our systems.",
+              "Legal or regulatory requirements."
+            ],
+            "Termination of a specific project or service will be governed by the applicable agreement, including its payment, handover and outstanding obligation provisions."
+          ]
+        },
+        {
+          "heading": "14. Privacy and Data Protection",
+          "blocks": [
+            "Your use of our website and services is also subject to our Privacy Policy.",
+            "We process information in accordance with applicable data protection and privacy requirements."
+          ]
+        },
+        {
+          "heading": "15. Third-Party Links",
+          "blocks": [
+            "Our website may contain links to external platforms and services. We do not control and are not responsible for third-party websites, their content or their terms of use."
+          ]
+        },
+        {
+          "heading": "16. Amendments",
+          "blocks": [
+            "We reserve the right to update these Terms and Conditions from time to time.",
+            "Changes will be published on this page with an updated effective date.",
+            "Continued website use after publication of revised terms does not override any separate signed agreement governing an existing project."
+          ]
+        },
+        {
+          "heading": "17. Governing Law and Jurisdiction",
+          "blocks": [
+            "These Terms and Conditions shall be governed by the laws of India.",
+            "Subject to applicable law and any separate written agreement, courts having competent jurisdiction at Hyderabad, Telangana, India shall have jurisdiction over disputes arising from these Terms."
+          ]
+        },
+        {
+          "heading": "18. Contact Information",
+          "blocks": [
+            "For questions regarding these Terms and Conditions, please contact:",
+            "AGENTRIX – AI & Technology Solutions",
+            "Operated by StayKaro Private Limited",
+            "Email: {email}",
+            "Registered Office: D-55/b, Station Road Colony, Bellampalli, Mancherial, Telangana 504251",
+            "Country: India"
+          ]
+        }
       ]
-    ]
+    }
+  },
+  {
+    "path": "/refund-policy/",
+    "title": "Refund Policy",
+    "heading": "Cancellation and Refund Policy",
+    "description": "How Agentrix handles project cancellations, subscription renewals and refund requests.",
+    "body": "At Agentrix, we are committed to providing transparent services and ensuring customer satisfaction.",
+    "policy": {
+      "dates": [],
+      "sections": [
+        {
+          "heading": "1. Advance Payments",
+          "blocks": [
+            "Advance payments are collected to initiate projects, allocate resources, and begin development. If a client cancels a project before work has commenced, the advance payment may be refunded after deducting any applicable transaction charges or expenses already incurred, provided these were disclosed or agreed upon."
+          ]
+        },
+        {
+          "heading": "2. Cancellation After Work Commencement",
+          "blocks": [
+            "If a cancellation request is made after project work has commenced, the refund amount will be calculated after deducting the value of work completed, resources utilized, and approved third-party expenses up to the cancellation date."
+          ]
+        },
+        {
+          "heading": "3. Completed Milestones and Deliverables",
+          "blocks": [
+            "Payments corresponding to completed and accepted milestones, delivered services, or completed work are generally non-refundable, except where otherwise agreed in writing or required by applicable law."
+          ]
+        },
+        {
+          "heading": "4. Subscription Services",
+          "blocks": [
+            "For subscription-based products or services, clients may cancel future renewals at any time. Payments for the current billing period are generally non-refundable, except where required by applicable law or specified in the subscription agreement."
+          ]
+        },
+        {
+          "heading": "5. Refund Processing",
+          "blocks": [
+            "Eligible refunds will be processed to the original payment method within 7–14 business days after approval. Actual crediting time may depend on the payment provider or financial institution."
+          ]
+        },
+        {
+          "heading": "6. How to Request a Cancellation or Refund",
+          "blocks": [
+            "Clients can submit cancellation or refund requests by emailing {email}, mentioning their registered email address, invoice number, project details, and reason for cancellation.",
+            "All requests will be reviewed individually, and the applicable refund amount and deductions will be communicated transparently.",
+            "Nothing in this policy limits any consumer rights or other statutory rights that cannot legally be excluded."
+          ]
+        }
+      ]
+    }
   },
   {
     "path": "/login/",
@@ -212,7 +648,7 @@
     "description": "Open the Agentrix presentation dashboard demo without using real credentials.",
     "eyebrow": "CLIENT AREA / DEMO",
     "heading": "A preview of what’s inside.",
-    "body": "This is a presentation-only login screen. Authentication is not connected. Use the button to open the static dashboard preview; do not enter or share a real password.",
+    "body": "Open a sample dashboard to see how client projects, shared files and updates could be organized.",
     "sections": [
       [
         "Dashboard preview",
