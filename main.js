@@ -70,7 +70,7 @@ document.querySelectorAll('[data-enquiry-email]').forEach(form => {
     const enquiry = new FormData(form);
     const budget = enquiry.get('budget');
     const timeline = enquiry.get('timeline');
-    const subject = 'Agentrix project enquiry';
+    const subject = 'AGENTRIXS project enquiry';
     const body = [
       `Name: ${enquiry.get('name')}`,
       `Email: ${enquiry.get('email')}`,

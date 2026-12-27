@@ -22,8 +22,8 @@ const faqGroups = [
   {
     label: "SERVICES & PRODUCTS",
     entries: [
-      ["What are Agentrix’s three service areas?","AI & Intelligent Automation; Software & Product Engineering; and Product Design & Engineering Support."],
-      ["Can you work with our existing software?","Yes. Agentrix can assess existing systems and discuss integrations, improvements, maintenance or a new build around them."],
+      ["What are AGENTRIXS’s three service areas?","AI & Intelligent Automation; Software & Product Engineering; and Product Design & Engineering Support."],
+      ["Can you work with our existing software?","Yes. AGENTRIXS can assess existing systems and discuss integrations, improvements, maintenance or a new build around them."],
       ["What is the status of AI Caller?","AI Caller is in private beta. Product capabilities and details are being verified."]
     ]
   },
@@ -31,8 +31,8 @@ const faqGroups = [
     label: "DELIVERY & ENQUIRIES",
     entries: [
       ["What does a typical delivery process include?","Work can move through discovery, planning, design, development, deployment and support, with the scope agreed for each project."],
-      ["Can you support a product after launch?","Ongoing engineering support, maintenance and optimization are part of Agentrix’s stated service capabilities."],
-      ["How do I send a project enquiry?","Fill out the enquiry form and open the draft in your email app. Agentrix receives it when you send the email."]
+      ["Can you support a product after launch?","Ongoing engineering support, maintenance and optimization are part of AGENTRIXS’s stated service capabilities."],
+      ["How do I send a project enquiry?","Fill out the enquiry form and open the draft in your email app. AGENTRIXS receives it when you send the email."]
     ]
   }
 ];
@@ -73,7 +73,7 @@ export function renderHome(escapeHtml) {
   </div>
 </section>
 <section class="partners" aria-labelledby="partner-title">
-  <h2 id="partner-title">Our partners</h2>
+  <h2 id="partner-title"><em>We work with the best partners</em></h2>
   <ul class="partner-logos" role="list">${partnerCards}
   </ul>
 </section>
@@ -81,27 +81,27 @@ export function renderHome(escapeHtml) {
   <div class="who-copy">
     <span class="section-kicker who-kicker">Who we are</span>
     <h2 id="who-title">We turn complex ideas into <em>intelligent digital products.</em></h2>
-    <p>Agentrix is an AI-first technology and software engineering company building intelligent automation, scalable applications and digital products for ambitious businesses.</p>
-    <a class="who-link" href="/about/">Get to know Agentrix <span aria-hidden="true">↗</span></a>
+    <p>AGENTRIXS is an AI-first technology and software engineering company building intelligent automation, scalable applications and digital products for ambitious businesses.</p>
+    <a class="who-link" href="/about/">Get to know AGENTRIXS <span aria-hidden="true">↗</span></a>
     <ul class="capability-strip" aria-label="How we work"><li>AI-first engineering</li><li>End-to-end development</li><li>Global delivery from India</li></ul>
   </div>
   <figure class="who-media"><video muted loop playsinline preload="none" poster="/assets/workplace-poster.svg" data-bg-video aria-label="Workplace footage illustrating collaborative technology work"><source src="/assets/kling_20261218_VIDEO_Create_a_1_93_0.mp4" type="video/mp4"></video><figcaption>Technology, shaped around people and the work they do.</figcaption></figure>
 </section>
  <section class="build-showcase transition-section" aria-labelledby="build-title">
    <div class="transition-heading"><h2 id="build-title">Three ways to move <em>forward.</em></h2></div>
-   <div class="delivery-columns" aria-label="Agentrix delivery approach">${steps}
+   <div class="delivery-columns" aria-label="AGENTRIXS delivery approach">${steps}
    </div>
  </section>
 <section class="product-showcase" aria-labelledby="products-title">
-  <div class="product-showcase-heading"><span class="section-kicker">OUR PRODUCTS</span><div><h2 id="products-title">An idea, taking <em>shape.</em></h2><p>Agentrix products begin with practical needs and grow through careful engineering.</p></div></div>
-  <article class="caller-feature"><div class="caller-feature-copy"><span class="product-status"><i></i> PRIVATE BETA</span><h3>AI Caller</h3><p>AI Caller is in private beta. Product capabilities and use cases are being verified.</p><a class="caller-details" href="/products/voice/">Explore AI Caller <span aria-hidden="true">↗</span></a></div><div class="caller-concept" role="img" aria-label="Concept interface preview, not a live product screen"><div class="concept-window"><div class="concept-titlebar"><i></i><i></i><i></i><span>AI CALLER / INTERFACE CONCEPT</span></div><div class="concept-content"><span class="concept-overline">PRODUCT CONCEPT · NOT A LIVE SCREEN</span><div class="concept-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="concept-baseline"><span>AGENTRIX / PRIVATE BETA</span><span>CONCEPT PREVIEW</span></div></div></div></div></article>
+  <div class="product-showcase-heading"><span class="section-kicker">OUR PRODUCTS</span><div><h2 id="products-title">An idea, taking <em>shape.</em></h2><p>AGENTRIXS products begin with practical needs and grow through careful engineering.</p></div></div>
+  <article class="caller-feature"><div class="caller-feature-copy"><span class="product-status"><i></i> PRIVATE BETA</span><h3>AI Caller</h3><p>AI Caller is in private beta. Product capabilities and use cases are being verified.</p><a class="caller-details" href="/products/voice/">Explore AI Caller <span aria-hidden="true">↗</span></a></div><div class="caller-concept" role="img" aria-label="Concept interface preview, not a live product screen"><div class="concept-window"><div class="concept-titlebar"><i></i><i></i><i></i><span>AI CALLER / INTERFACE CONCEPT</span></div><div class="concept-content"><span class="concept-overline">PRODUCT CONCEPT · NOT A LIVE SCREEN</span><div class="concept-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="concept-baseline"><span>AGENTRIXS / PRIVATE BETA</span><span>CONCEPT PREVIEW</span></div></div></div></div></article>
 </section>
 
 <section class="faq section" aria-labelledby="home-faq-title">
   <div class="section-kicker">04 — QUESTIONS</div>
   <div class="faq-content">
     <h2 id="home-faq-title">Frequently Asked <em>Questions.</em></h2>
-    <p class="faq-intro">Clear answers about working with Agentrix, our services and how projects move forward.</p>${faqs}
+    <p class="faq-intro">Clear answers about working with AGENTRIXS, our services and how projects move forward.</p>${faqs}
   </div>
 </section>
 </main>`;

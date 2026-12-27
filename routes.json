@@ -2,7 +2,7 @@
   {
     "path": "/services/",
     "title": "Services",
-    "description": "AI automation, software engineering, product design and engineering support from Agentrix.",
+    "description": "AI automation, software engineering, product design and engineering support from AGENTRIXS.",
     "kind": "services",
     "heading": "Build what your business needs next.",
     "body": "We help businesses automate operations, develop intelligent AI solutions and build custom software that solves real-world challenges. From the first idea to deployment, we turn your requirements into reliable technology.",
@@ -52,7 +52,7 @@
   {
     "path": "/services/software-engineering/",
     "title": "Software & Product Engineering",
-    "description": "Web, mobile, SaaS and enterprise software engineering from Agentrix.",
+    "description": "Web, mobile, SaaS and enterprise software engineering from AGENTRIXS.",
     "eyebrow": "SERVICE / 02",
     "heading": "Software built around the way you work.",
     "body": "From a new digital product to an internal business system, we design and engineer software around clear user and operational needs.",
@@ -102,14 +102,14 @@
   {
     "path": "/products/",
     "title": "Products",
-    "description": "Explore Agentrix proprietary products, including AI Caller, currently in private beta.",
+    "description": "Explore AGENTRIXS proprietary products, including AI Caller, currently in private beta.",
     "eyebrow": "PRODUCTS",
     "heading": "Products built from real needs.",
     "body": "Our product portfolio is growing. AI Caller is currently in private beta. Additional product information will be shared when its approved name and details are ready.",
     "sections": [
       [
         "AI Caller · Private beta",
-        "An Agentrix product in private beta. Product capabilities, integrations and use cases are being verified.",
+        "An AGENTRIXS product in private beta. Product capabilities, integrations and use cases are being verified.",
         "/products/voice/"
       ],
       [
@@ -122,10 +122,10 @@
   {
     "path": "/products/voice/",
     "title": "AI Caller · Private beta",
-    "description": "Learn about AI Caller, an Agentrix product in private beta.",
-    "eyebrow": "AGENTRIX PRODUCT / PRIVATE BETA",
+    "description": "Learn about AI Caller, an AGENTRIXS product in private beta.",
+    "eyebrow": "AGENTRIXS PRODUCT / PRIVATE BETA",
     "heading": "A new way to think about voice workflows.",
-    "body": "AI Caller is an Agentrix product in private beta. Product capabilities, integrations and use cases are being verified; contact Agentrix to express interest. No feature or performance claims are made here.",
+    "body": "AI Caller is an AGENTRIXS product in private beta. Product capabilities, integrations and use cases are being verified; contact AGENTRIXS to express interest. No feature or performance claims are made here.",
     "sections": [
       [
         "Availability",
@@ -141,11 +141,11 @@
   },
   {
     "path": "/about/",
-    "title": "About Agentrix",
-    "description": "Agentrix is an AI-first technology company and enterprise software engineering partner.",
-    "eyebrow": "ABOUT AGENTRIX",
+    "title": "About AGENTRIXS",
+    "description": "AGENTRIXS is an AI-first technology company and enterprise software engineering partner.",
+    "eyebrow": "ABOUT AGENTRIXS",
     "heading": "Engineering with intent.",
-    "body": "Agentrix works with startups, small and medium-sized businesses, and enterprises in India and international markets. We design, build, integrate, deploy and support business software and intelligent automation.",
+    "body": "AGENTRIXS works with startups, small and medium-sized businesses, and enterprises in India and international markets. We design, build, integrate, deploy and support business software and intelligent automation.",
     "sections": [
       [
         "Our approach",
@@ -161,8 +161,8 @@
   },
   {
     "path": "/contact/",
-    "title": "Contact Agentrix",
-    "description": "Start a business project enquiry with Agentrix.",
+    "title": "Contact AGENTRIXS",
+    "description": "Start a business project enquiry with AGENTRIXS.",
     "eyebrow": "START A CONVERSATION",
     "heading": "Tell us what you’re working on.",
     "body": "Tell us about your project. The enquiry form prepares an email draft you can review and send.",
@@ -179,7 +179,7 @@
     "path": "/privacy-policy/",
     "title": "Privacy Policy",
     "heading": "Privacy Policy",
-    "description": "How Agentrix collects, uses, stores and protects personal and business information.",
+    "description": "How AGENTRIXS collects, uses, stores and protects personal and business information.",
     "body": "",
     "policy": {
       "dates": [
@@ -190,8 +190,8 @@
         {
           "heading": "1. Introduction",
           "blocks": [
-            "Welcome to Agentrix. We respect your privacy and are committed to protecting the personal and business information you share with us.",
-            "Agentrix is a business brand operated by StayKaro Private Limited, a company incorporated in India. This Privacy Policy explains how we collect, use, store, process and protect information when you visit our website, contact us, purchase our services or use our products and solutions.",
+            "Welcome to AGENTRIXS. We respect your privacy and are committed to protecting the personal and business information you share with us.",
+            "AGENTRIXS is a business brand operated by StayKaro Private Limited, a company incorporated in India. This Privacy Policy explains how we collect, use, store, process and protect information when you visit our website, contact us, purchase our services or use our products and solutions.",
             "By accessing our website or using our services, you acknowledge that you have read this Privacy Policy."
           ]
         },
@@ -253,7 +253,7 @@
         {
           "heading": "4. AI and Automated Technologies",
           "blocks": [
-            "Agentrix develops and provides AI-powered solutions, including AI agents, conversational systems, voice automation and workflow automation.",
+            "AGENTRIXS develops and provides AI-powered solutions, including AI agents, conversational systems, voice automation and workflow automation.",
             "Depending on the services you use, information may be processed by AI models, cloud infrastructure providers and third-party technology platforms to deliver the requested functionality.",
             "Where AI-powered voice or conversational services involve recording or processing conversations, appropriate disclosures and permissions should be provided by the relevant service operator.",
             "We do not intend to use confidential client information to train publicly available AI models without the necessary authorization."
@@ -279,7 +279,7 @@
         {
           "heading": "6. International Data Transfers",
           "blocks": [
-            "Agentrix may work with clients and technology providers located in different countries.",
+            "AGENTRIXS may work with clients and technology providers located in different countries.",
             "Information may therefore be processed or transferred across international borders where necessary to deliver services, subject to applicable data protection laws and relevant contractual safeguards."
           ]
         },
@@ -361,7 +361,7 @@
           "heading": "14. Contact Information",
           "blocks": [
             "For privacy-related enquiries, requests or complaints, please contact:",
-            "AGENTRIX – AI & Technology Solutions",
+            "AGENTRIXS – AI & Technology Solutions",
             "Operated by StayKaro Private Limited",
             "Email: {email}",
             "Registered Office: D-55/b, Station Road Colony, Bellampalli, Mancherial, Telangana 504251",
@@ -376,7 +376,7 @@
     "path": "/terms/",
     "title": "Terms",
     "heading": "Terms and Conditions",
-    "description": "Terms and conditions for the Agentrix website, products and services.",
+    "description": "Terms and conditions for the AGENTRIXS website, products and services.",
     "body": "",
     "policy": {
       "dates": [
@@ -387,9 +387,9 @@
         {
           "heading": "1. Introduction",
           "blocks": [
-            "Welcome to Agentrix.",
-            "These Terms and Conditions govern your access to and use of the Agentrix website, products, services and related business offerings.",
-            "Agentrix is a business brand operated by StayKaro Private Limited, an Indian private limited company.",
+            "Welcome to AGENTRIXS.",
+            "These Terms and Conditions govern your access to and use of the AGENTRIXS website, products, services and related business offerings.",
+            "AGENTRIXS is a business brand operated by StayKaro Private Limited, an Indian private limited company.",
             "By accessing our website, submitting an enquiry, purchasing our services or using our solutions, you agree to these Terms and Conditions.",
             "If you do not agree with these terms, please discontinue using our website and services."
           ]
@@ -397,7 +397,7 @@
         {
           "heading": "2. Our Services",
           "blocks": [
-            "Agentrix provides technology and software-related services, which may include:",
+            "AGENTRIXS provides technology and software-related services, which may include:",
             [
               "Artificial Intelligence and Agentic AI development.",
               "AI-powered business automation.",
@@ -470,7 +470,7 @@
               "A revised project schedule.",
               "Written approval from both parties."
             ],
-            "Agentrix is not obligated to undertake additional work until the relevant change request is approved."
+            "AGENTRIXS is not obligated to undertake additional work until the relevant change request is approved."
           ]
         },
         {
@@ -494,10 +494,10 @@
           "blocks": [
             "Unless otherwise agreed in a signed contract or SOW:",
             [
-              "Agentrix retains ownership of its pre-existing tools, frameworks, libraries, reusable components, development methodologies and proprietary technology.",
+              "AGENTRIXS retains ownership of its pre-existing tools, frameworks, libraries, reusable components, development methodologies and proprietary technology.",
               "Client-specific deliverables and ownership rights will be governed by the relevant project agreement.",
               "Third-party software, APIs, open-source libraries and AI models remain subject to their respective licence terms.",
-              "Clients must not reproduce, redistribute or commercially exploit Agentrix proprietary materials without written permission."
+              "Clients must not reproduce, redistribute or commercially exploit AGENTRIXS proprietary materials without written permission."
             ],
             "Where ownership of custom-developed software is intended to transfer to a client, the applicable transfer conditions must be expressly documented in the project agreement and any agreed payments must be completed."
           ]
@@ -529,7 +529,7 @@
         {
           "heading": "12. Limitation of Liability",
           "blocks": [
-            "To the maximum extent permitted by applicable law, Agentrix and StayKaro Private Limited shall not be responsible for indirect, incidental, special or consequential losses arising from the use of the website or services.",
+            "To the maximum extent permitted by applicable law, AGENTRIXS and StayKaro Private Limited shall not be responsible for indirect, incidental, special or consequential losses arising from the use of the website or services.",
             "Nothing in these Terms excludes liability that cannot legally be excluded.",
             "Any additional limitation of liability, including financial caps, must be agreed in the applicable client contract."
           ]
@@ -581,7 +581,7 @@
           "heading": "18. Contact Information",
           "blocks": [
             "For questions regarding these Terms and Conditions, please contact:",
-            "AGENTRIX – AI & Technology Solutions",
+            "AGENTRIXS – AI & Technology Solutions",
             "Operated by StayKaro Private Limited",
             "Email: {email}",
             "Registered Office: D-55/b, Station Road Colony, Bellampalli, Mancherial, Telangana 504251",
@@ -595,8 +595,8 @@
     "path": "/refund-policy/",
     "title": "Refund Policy",
     "heading": "Cancellation and Refund Policy",
-    "description": "How Agentrix handles project cancellations, subscription renewals and refund requests.",
-    "body": "At Agentrix, we are committed to providing transparent services and ensuring customer satisfaction.",
+    "description": "How AGENTRIXS handles project cancellations, subscription renewals and refund requests.",
+    "body": "At AGENTRIXS, we are committed to providing transparent services and ensuring customer satisfaction.",
     "policy": {
       "dates": [],
       "sections": [
@@ -645,7 +645,7 @@
     "path": "/login/",
     "kind": "login",
     "title": "Client Preview Login",
-    "description": "Open the Agentrix presentation dashboard demo without using real credentials.",
+    "description": "Open the AGENTRIXS presentation dashboard demo without using real credentials.",
     "eyebrow": "CLIENT AREA / DEMO",
     "heading": "A preview of what’s inside.",
     "body": "Open a sample dashboard to see how client projects, shared files and updates could be organized.",
@@ -682,7 +682,7 @@
     "path": "/dashboard-preview/",
     "kind": "dashboard",
     "title": "Dashboard Preview",
-    "description": "A static presentation preview of a possible Agentrix client dashboard.",
+    "description": "A static presentation preview of a possible AGENTRIXS client dashboard.",
     "eyebrow": "CLIENT AREA / STATIC PREVIEW",
     "heading": "A clearer view of the work.",
     "body": "Illustrative dashboard layout for presentation. All figures, activity, and records are placeholders; no client account or live data is connected.",

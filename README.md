@@ -1,4 +1,4 @@
-# Agentrix corporate website
+# AGENTRIXS corporate website
 
 This workspace contains a dependency-free static site generator. Pages are emitted as HTML files so each route has meaningful content and metadata in its initial response; page content does not depend on client-side route replacement.
 

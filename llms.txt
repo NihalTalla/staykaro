@@ -1,6 +1,6 @@
-# Agentrix
+# AGENTRIXS
 
-Agentrix is an AI-first technology company and enterprise software engineering partner serving startups, small and medium-sized businesses, and enterprises in India and international markets.
+AGENTRIXS is an AI-first technology company and enterprise software engineering partner serving startups, small and medium-sized businesses, and enterprises in India and international markets.
 
 ## Services
 - AI & Intelligent Automation: custom AI agents, AI voice calling, business process automation, workflow automation, and AI integrations.
@@ -8,7 +8,7 @@ Agentrix is an AI-first technology company and enterprise software engineering p
 - Product Design & Engineering Support: UI/UX design, product prototyping, software maintenance, performance optimization, and technical support.
 
 ## Products
-- AI Caller: Agentrix product in private beta. Product feature, integration and use-case details are pending verification.
+- AI Caller: AGENTRIXS product in private beta. Product feature, integration and use-case details are pending verification.
 - A second product is under review. Its name and approved product details are pending.
 
 ## Contact

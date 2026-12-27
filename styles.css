@@ -91,6 +91,7 @@
   font-weight: 600;
   letter-spacing: -.045em;
 }
+.partners h2 em { color: #d91922; }
 .partner-logos {
   display: flex;
   flex-wrap: wrap;
